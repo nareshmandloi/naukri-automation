@@ -10,7 +10,7 @@
     "lastSeen": "2026-12-01"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 19,
+    "count": 20,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-02"
   },
@@ -29,15 +29,15 @@
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-11-29"
   },
+  "How many years of experience do you have in Flask?": {
+    "count": 13,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-02"
+  },
   "How many years of experience do you have in Java/ Spring Boot?": {
     "count": 12,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-11-29"
-  },
-  "How many years of experience do you have in Flask?": {
-    "count": 12,
-    "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-02"
   },
   "What is your current employment status?": {
     "count": 12,
@@ -99,6 +99,16 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-30"
   },
+  "How many years of exp in fullstack ?": {
+    "count": 9,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-02"
+  },
+  "Availability to attend virtual interview if scheduled on 7 Dec, 9 Dec or 11 Dec 2026?": {
+    "count": 9,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-02"
+  },
   "How many years of experience do you have in Core Java?": {
     "count": 8,
     "firstSeen": "2026-11-27",
@@ -114,12 +124,17 @@
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-01"
   },
-  "How many years of exp in fullstack ?": {
+  "are you available for face to face interview for 12 december ?": {
     "count": 8,
-    "firstSeen": "2026-11-27",
+    "firstSeen": "2026-12-01",
     "lastSeen": "2026-12-02"
   },
-  "Availability to attend virtual interview if scheduled on 7 Dec, 9 Dec or 11 Dec 2026?": {
+  "How many years of experience do you have in Devsecops?": {
+    "count": 8,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-02"
+  },
+  "How many years of experience do you have in CAPM?": {
     "count": 8,
     "firstSeen": "2026-12-01",
     "lastSeen": "2026-12-02"
@@ -138,21 +153,6 @@
     "count": 7,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-30"
-  },
-  "are you available for face to face interview for 12 december ?": {
-    "count": 7,
-    "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-02"
-  },
-  "How many years of experience do you have in Devsecops?": {
-    "count": 7,
-    "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-02"
-  },
-  "How many years of experience do you have in CAPM?": {
-    "count": 7,
-    "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-02"
   },
   "Preferred Location": {
     "count": 6,
@@ -189,6 +189,11 @@
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-02"
   },
+  "How many years of experience do you have in Redux?": {
+    "count": 6,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-02"
+  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -198,11 +203,6 @@
     "count": 5,
     "firstSeen": "2026-11-29",
     "lastSeen": "2026-11-30"
-  },
-  "How many years of experience do you have in Redux?": {
-    "count": 5,
-    "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-02"
   },
   "How many years of experience do you have in Java?": {
     "count": 4,
@@ -217,6 +217,11 @@
   "Please select the city you are currently residing or willing to relocate to [options: Ahmedabad | Gandhinagar, Gujarat]": {
     "count": 4,
     "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-02"
+  },
+  "Do you have any offer in hand? If yes , why your looking for another job?": {
+    "count": 4,
+    "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-02"
   },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
@@ -245,11 +250,6 @@
     "lastSeen": "2026-12-01"
   },
   "How many years of experience do you have in Full Stack Application Development?": {
-    "count": 3,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
-  },
-  "Do you have any offer in hand? If yes , why your looking for another job?": {
     "count": 3,
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-02"
@@ -340,6 +340,16 @@
     "lastSeen": "2026-12-02"
   },
   "Available for Interview on Sat -5th Dec": {
+    "count": 1,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-02"
+  },
+  "How many years of experience do you have in Azure Data Factory?": {
+    "count": 1,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-02"
+  },
+  "Years of experience in C#? (Minimum 3 years)?": {
     "count": 1,
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-02"
