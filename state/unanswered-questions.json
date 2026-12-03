@@ -19,6 +19,11 @@
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-01"
   },
+  "How many years of experience do you have in Flask?": {
+    "count": 14,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-03"
+  },
   "How many years of experience do you have in Fullstack Development?": {
     "count": 13,
     "firstSeen": "2026-11-26",
@@ -28,11 +33,6 @@
     "count": 13,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-11-29"
-  },
-  "How many years of experience do you have in Flask?": {
-    "count": 13,
-    "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-02"
   },
   "How many years of experience do you have in Java/ Spring Boot?": {
     "count": 12,
@@ -74,6 +74,11 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-30"
   },
+  "How many years of exp in fullstack ?": {
+    "count": 11,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-03"
+  },
   "How many years of experience do you have in Java 8/11/21?": {
     "count": 10,
     "firstSeen": "2026-11-26",
@@ -83,11 +88,6 @@
     "count": 10,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-11-29"
-  },
-  "How many years of exp in fullstack ?": {
-    "count": 10,
-    "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-02"
   },
   "Availability to attend virtual interview if scheduled on 7 Dec, 9 Dec or 11 Dec 2026?": {
     "count": 10,
@@ -254,6 +254,11 @@
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-02"
   },
+  "Years of experience in C#? (Minimum 3 years)?": {
+    "count": 3,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-03"
+  },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
     "firstSeen": "2026-11-25",
@@ -284,10 +289,25 @@
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30"
   },
-  "Years of experience in C#? (Minimum 3 years)?": {
+  "what is your current physical locations?": {
     "count": 2,
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
+    "lastSeen": "2026-12-03"
+  },
+  "Available for Interview on Sat -5th Dec": {
+    "count": 2,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-03"
+  },
+  "How many years of experience do you have in Azure Data Factory?": {
+    "count": 2,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-03"
+  },
+  "How many years of experience do you have in VS Code?": {
+    "count": 2,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-03"
   },
   "Do you have PF for all of your employments?": {
     "count": 1,
@@ -339,24 +359,14 @@
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-02"
   },
-  "what is your current physical locations?": {
+  "How many years of experience do you have in Springboot?": {
     "count": 1,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
+    "firstSeen": "2026-12-03",
+    "lastSeen": "2026-12-03"
   },
-  "Available for Interview on Sat -5th Dec": {
+  "Which of these locations are you willing to relocate to? [options: Bengaluru | Hyderabad | Pune]": {
     "count": 1,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
-  },
-  "How many years of experience do you have in Azure Data Factory?": {
-    "count": 1,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
-  },
-  "How many years of experience do you have in VS Code?": {
-    "count": 1,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
+    "firstSeen": "2026-12-03",
+    "lastSeen": "2026-12-03"
   }
 }
