@@ -10,34 +10,34 @@
     "lastSeen": "2026-12-01"
   },
   "How many years of experience do you have in Flask?": {
-    "count": 24,
+    "count": 25,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-04"
+    "lastSeen": "2026-12-05"
+  },
+  "How many years of exp in fullstack ?": {
+    "count": 21,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-05"
   },
   "How many years of experience do you have in Java Fullstack?": {
     "count": 20,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-02"
   },
-  "How many years of exp in fullstack ?": {
-    "count": 20,
-    "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-04"
-  },
   "How many years of experience do you have in Adobe?": {
-    "count": 19,
+    "count": 20,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-04"
+    "lastSeen": "2026-12-05"
   },
   "How many years of experience do you have in Java/ Spring Boot?": {
-    "count": 18,
+    "count": 19,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-04"
+    "lastSeen": "2026-12-05"
   },
   "What GenAI technologies have you worked on? (LLM, OpenAI, Azure OpenAI, RAG, AI Agents, MCP, LangChain, etc.)": {
-    "count": 17,
+    "count": 18,
     "firstSeen": "2026-11-28",
-    "lastSeen": "2026-12-04"
+    "lastSeen": "2026-12-05"
   },
   "Are you available to take an Interview on Saturday (Virtual Round)?": {
     "count": 15,
@@ -54,15 +54,15 @@
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-11-29"
   },
+  "How many years of experience do you have in VS Code?": {
+    "count": 13,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-05"
+  },
   "What is your current employment status?": {
     "count": 12,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-02"
-  },
-  "How many years of experience do you have in VS Code?": {
-    "count": 12,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-04"
   },
   "How many years of experience do you have in Web Developer Lead?": {
     "count": 11,
@@ -89,6 +89,11 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-30"
   },
+  "Are you available for a interview?(Virtual)": {
+    "count": 11,
+    "firstSeen": "2026-11-26",
+    "lastSeen": "2026-12-05"
+  },
   "How many years of experience do you have in Java 8/11/21?": {
     "count": 10,
     "firstSeen": "2026-11-26",
@@ -103,11 +108,6 @@
     "count": 10,
     "firstSeen": "2026-12-01",
     "lastSeen": "2026-12-02"
-  },
-  "Are you available for a interview?(Virtual)": {
-    "count": 10,
-    "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-04"
   },
   "Are you a full stack developer?": {
     "count": 9,
@@ -154,6 +154,11 @@
     "firstSeen": "2026-12-01",
     "lastSeen": "2026-12-02"
   },
+  "Are you currently residing in Bengaluru ?": {
+    "count": 8,
+    "firstSeen": "2026-12-03",
+    "lastSeen": "2026-12-05"
+  },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
     "firstSeen": "2026-11-27",
@@ -164,10 +169,10 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-30"
   },
-  "Are you currently residing in Bengaluru ?": {
+  "How much exp you have in NODE js ?": {
     "count": 7,
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-04"
+    "lastSeen": "2026-12-05"
   },
   "Preferred Location": {
     "count": 6,
@@ -214,11 +219,6 @@
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-03"
   },
-  "How much exp you have in NODE js ?": {
-    "count": 6,
-    "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-04"
-  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -264,6 +264,11 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
   },
+  "Are you comfortable for F2F drive on 12th Dec 2026?": {
+    "count": 4,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-05"
+  },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
     "count": 3,
     "firstSeen": "2026-11-26",
@@ -295,11 +300,6 @@
     "lastSeen": "2026-12-02"
   },
   "Do you hold experience in Pharma/Life sciences domain": {
-    "count": 3,
-    "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-04"
-  },
-  "Are you comfortable for F2F drive on 12th Dec 2026?": {
     "count": 3,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
