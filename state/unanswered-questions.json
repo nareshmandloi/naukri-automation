@@ -25,12 +25,12 @@
     "lastSeen": "2026-12-06"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 24,
+    "count": 25,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-06"
   },
   "How many years of experience do you have in VS Code?": {
-    "count": 23,
+    "count": 24,
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-06"
   },
@@ -94,6 +94,11 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-30"
   },
+  "This is for Infosys. Are you ok?": {
+    "count": 11,
+    "firstSeen": "2026-12-05",
+    "lastSeen": "2026-12-06"
+  },
   "How many years of experience do you have in Java 8/11/21?": {
     "count": 10,
     "firstSeen": "2026-11-26",
@@ -117,11 +122,6 @@
   "Are you comfortable for F2F drive on 12th Dec 2026?": {
     "count": 10,
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-06"
-  },
-  "This is for Infosys. Are you ok?": {
-    "count": 10,
-    "firstSeen": "2026-12-05",
     "lastSeen": "2026-12-06"
   },
   "Are you a full stack developer?": {
@@ -229,6 +229,11 @@
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-03"
   },
+  "Are you working as Java Full stack Developer?": {
+    "count": 6,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -239,7 +244,17 @@
     "firstSeen": "2026-11-29",
     "lastSeen": "2026-11-30"
   },
-  "Are you working as Java Full stack Developer?": {
+  "what is your current location? [options: Yes | No]": {
+    "count": 5,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
+  "How many years of experience do you have in Laravel?": {
+    "count": 5,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
+  "How many years of experience do you have in Ansible?": {
     "count": 5,
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-06"
@@ -279,17 +294,7 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
   },
-  "what is your current location? [options: Yes | No]": {
-    "count": 4,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
-  },
-  "How many years of experience do you have in Laravel?": {
-    "count": 4,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
-  },
-  "How many years of experience do you have in Ansible?": {
+  "How many years of hands-on experience do you have in Core Java and Spring Boot?": {
     "count": 4,
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-06"
@@ -328,11 +333,6 @@
     "count": 3,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
-  },
-  "How many years of hands-on experience do you have in Core Java and Spring Boot?": {
-    "count": 3,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
   },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
