@@ -25,12 +25,12 @@
     "lastSeen": "2026-12-06"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 23,
+    "count": 24,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-06"
   },
   "How many years of experience do you have in VS Code?": {
-    "count": 22,
+    "count": 23,
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-06"
   },
@@ -119,6 +119,11 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-06"
   },
+  "This is for Infosys. Are you ok?": {
+    "count": 10,
+    "firstSeen": "2026-12-05",
+    "lastSeen": "2026-12-06"
+  },
   "Are you a full stack developer?": {
     "count": 9,
     "firstSeen": "2026-11-26",
@@ -143,11 +148,6 @@
     "count": 9,
     "firstSeen": "2026-12-01",
     "lastSeen": "2026-12-02"
-  },
-  "This is for Infosys. Are you ok?": {
-    "count": 9,
-    "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-06"
   },
   "How many years of experience do you have in Core Java?": {
     "count": 8,
@@ -239,6 +239,11 @@
     "firstSeen": "2026-11-29",
     "lastSeen": "2026-11-30"
   },
+  "Are you working as Java Full stack Developer?": {
+    "count": 5,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
   "How many years of experience do you have in Java?": {
     "count": 4,
     "firstSeen": "2026-11-25",
@@ -274,7 +279,17 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
   },
-  "Are you working as Java Full stack Developer?": {
+  "what is your current location? [options: Yes | No]": {
+    "count": 4,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
+  "How many years of experience do you have in Laravel?": {
+    "count": 4,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
+  "How many years of experience do you have in Ansible?": {
     "count": 4,
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-06"
@@ -314,17 +329,7 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
   },
-  "what is your current location? [options: Yes | No]": {
-    "count": 3,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
-  },
-  "How many years of experience do you have in Laravel?": {
-    "count": 3,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
-  },
-  "How many years of experience do you have in Ansible?": {
+  "How many years of hands-on experience do you have in Core Java and Spring Boot?": {
     "count": 3,
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-06"
@@ -368,11 +373,6 @@
     "count": 2,
     "firstSeen": "2026-12-03",
     "lastSeen": "2026-12-03"
-  },
-  "How many years of hands-on experience do you have in Core Java and Spring Boot?": {
-    "count": 2,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
   },
   "Do you have PF for all of your employments?": {
     "count": 1,
