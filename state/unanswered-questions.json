@@ -19,6 +19,11 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-07"
   },
+  "How many years of experience do you have in VS Code?": {
+    "count": 26,
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-07"
+  },
   "Will you attend the walk-in?": {
     "count": 25,
     "firstSeen": "2026-11-25",
@@ -28,11 +33,6 @@
     "count": 25,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-06"
-  },
-  "How many years of experience do you have in VS Code?": {
-    "count": 25,
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-07"
   },
   "How many years of experience do you have in Adobe?": {
     "count": 20,
@@ -65,9 +65,9 @@
     "lastSeen": "2026-11-26"
   },
   "What is your current employment status?": {
-    "count": 12,
+    "count": 13,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-02"
+    "lastSeen": "2026-12-07"
   },
   "This is for Infosys. Are you ok?": {
     "count": 12,
@@ -169,6 +169,11 @@
     "firstSeen": "2026-12-03",
     "lastSeen": "2026-12-05"
   },
+  "Are you working as Java Full stack Developer?": {
+    "count": 8,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-07"
+  },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
     "firstSeen": "2026-11-27",
@@ -183,11 +188,6 @@
     "count": 7,
     "firstSeen": "2026-12-03",
     "lastSeen": "2026-12-05"
-  },
-  "Are you working as Java Full stack Developer?": {
-    "count": 7,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-07"
   },
   "Preferred Location": {
     "count": 6,
@@ -244,6 +244,11 @@
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-07"
   },
+  "How many years of hands-on experience do you have in Core Java and Spring Boot?": {
+    "count": 6,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-07"
+  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -258,11 +263,6 @@
     "count": 5,
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-06"
-  },
-  "How many years of hands-on experience do you have in Core Java and Spring Boot?": {
-    "count": 5,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-07"
   },
   "How many years of experience do you have in Java?": {
     "count": 4,
@@ -438,5 +438,10 @@
     "count": 1,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
+  },
+  "Are you available for F2F discussion on 12th Dec'26 at Bangalore location": {
+    "count": 1,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   }
 }
