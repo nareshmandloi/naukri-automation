@@ -1,23 +1,23 @@
 {
   "How many years of experience do you have in VS Code?": {
-    "count": 36,
+    "count": 37,
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "How many years of experience do you have in Flask?": {
-    "count": 35,
+    "count": 36,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "How many years of exp in fullstack ?": {
-    "count": 32,
+    "count": 33,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "How many years of experience do you have in Java/ Spring Boot?": {
-    "count": 28,
+    "count": 29,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   "How many years of experience do you have in Java Fullstack?": {
     "count": 27,
@@ -279,6 +279,11 @@
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-08"
   },
+  "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
+    "count": 5,
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-09"
+  },
   "How many years of experience do you have in Java?": {
     "count": 4,
     "firstSeen": "2026-11-25",
@@ -313,11 +318,6 @@
     "count": 4,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
-  },
-  "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
-    "count": 4,
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
   },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
     "count": 3,
@@ -488,5 +488,15 @@
     "count": 1,
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-07"
+  },
+  "Which of these locations are you willing to relocate to? [options: Bengaluru | Hyderabad]": {
+    "count": 1,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
+  },
+  "How many years of experience do you have in C#?": {
+    "count": 1,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
   }
 }
