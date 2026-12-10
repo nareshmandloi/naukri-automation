@@ -15,7 +15,7 @@
     "lastSeen": "2026-12-09"
   },
   "How many years of experience do you have in .Net?": {
-    "count": 33,
+    "count": 34,
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-10"
   },
@@ -25,7 +25,7 @@
     "lastSeen": "2026-12-09"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 30,
+    "count": 31,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-10"
   },
@@ -64,15 +64,15 @@
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-01"
   },
+  "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
+    "count": 14,
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-10"
+  },
   "How many years of experience do you have in Fullstack Development?": {
     "count": 13,
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-11-26"
-  },
-  "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
-    "count": 13,
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-10"
   },
   "This is for Infosys. Are you ok?": {
     "count": 12,
@@ -189,6 +189,11 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-08"
   },
+  "Available for F2F interview on Saturday 12-Dec-26": {
+    "count": 8,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-10"
+  },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
     "firstSeen": "2026-11-27",
@@ -199,12 +204,12 @@
     "firstSeen": "2026-12-03",
     "lastSeen": "2026-12-05"
   },
-  "Available for F2F interview on Saturday 12-Dec-26": {
+  "what is your current location ? [options: Bengaluru | Hyderabad]": {
     "count": 7,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
   },
-  "what is your current location ? [options: Bengaluru | Hyderabad]": {
+  "How many years of experience do you have in Agentic Ai?": {
     "count": 7,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
@@ -269,7 +274,12 @@
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-10"
   },
-  "How many years of experience do you have in Agentic Ai?": {
+  "Are you available for In Person Interview on 14th November 2026 at EPAM Gurgaon Office": {
+    "count": 6,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-10"
+  },
+  "May i know your years of experience in Hands on coding in Java?": {
     "count": 6,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
@@ -304,17 +314,7 @@
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-08"
   },
-  "Are you available for In Person Interview on 14th November 2026 at EPAM Gurgaon Office": {
-    "count": 5,
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-10"
-  },
   "Are you comfortable with English?": {
-    "count": 5,
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-10"
-  },
-  "May i know your years of experience in Hands on coding in Java?": {
     "count": 5,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
@@ -357,6 +357,11 @@
   "Do you have form 16 and P/F A/c of current & previous company": {
     "count": 4,
     "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-10"
+  },
+  "Please mention your PAN card number to check for duplicacy for registration?": {
+    "count": 4,
+    "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-10"
   },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
@@ -403,11 +408,6 @@
     "count": 3,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
-  },
-  "Please mention your PAN card number to check for duplicacy for registration?": {
-    "count": 3,
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
   },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
@@ -463,6 +463,11 @@
     "count": 2,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
+  },
+  "Last round face to face in viman Nagr ok for You?": {
+    "count": 2,
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-10"
   },
   "How many years of experience do you have in Aem?": {
     "count": 1,
@@ -539,7 +544,12 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
-  "Last round face to face in viman Nagr ok for You?": {
+  "How many years of experience do you have in Full Stack Development?": {
+    "count": 1,
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-10"
+  },
+  "Are you available to take virtual interviews on 12th Dec?": {
     "count": 1,
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-10"
