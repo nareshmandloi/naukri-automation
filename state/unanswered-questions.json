@@ -5,11 +5,16 @@
     "lastSeen": "2026-12-09"
   },
   "How many years of experience do you have in Flask?": {
-    "count": 40,
+    "count": 41,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-11"
   },
   "How many years of exp in fullstack ?": {
+    "count": 36,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-11"
+  },
+  "How many years of experience do you have in Java/ Spring Boot?": {
     "count": 35,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-11"
@@ -19,13 +24,8 @@
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-10"
   },
-  "How many years of experience do you have in Java/ Spring Boot?": {
-    "count": 34,
-    "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-11"
-  },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 33,
+    "count": 34,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-11"
   },
@@ -60,7 +60,7 @@
     "lastSeen": "2026-12-05"
   },
   "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
-    "count": 16,
+    "count": 17,
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-11"
   },
@@ -214,6 +214,11 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
   },
+  "Please mention your PAN card number to check for duplicacy for registration?": {
+    "count": 7,
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-11"
+  },
   "Preferred Location": {
     "count": 6,
     "firstSeen": "2026-11-26",
@@ -284,11 +289,6 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
   },
-  "Please mention your PAN card number to check for duplicacy for registration?": {
-    "count": 6,
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-11"
-  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -329,6 +329,11 @@
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-11"
   },
+  "Last round face to face in viman Nagr ok for You?": {
+    "count": 5,
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-11"
+  },
   "How many years of experience do you have in Java?": {
     "count": 4,
     "firstSeen": "2026-11-25",
@@ -364,7 +369,12 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
   },
-  "Last round face to face in viman Nagr ok for You?": {
+  "How many years of experience do you have in Full Stack Development?": {
+    "count": 4,
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-11"
+  },
+  "Are you available to take virtual interviews on 12th Dec?": {
     "count": 4,
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-11"
@@ -413,16 +423,6 @@
     "count": 3,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
-  },
-  "How many years of experience do you have in Full Stack Development?": {
-    "count": 3,
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-11"
-  },
-  "Are you available to take virtual interviews on 12th Dec?": {
-    "count": 3,
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-11"
   },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
@@ -555,6 +555,11 @@
     "lastSeen": "2026-12-09"
   },
   "What is your experience working with Python with Fast API / Flask?": {
+    "count": 1,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  "Have you used AI tools like Cursor, GitHub Copilot or Claude for development?": {
     "count": 1,
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11"
