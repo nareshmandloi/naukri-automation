@@ -1,6 +1,6 @@
 {
   "How many years of experience do you have in Flask?": {
-    "count": 43,
+    "count": 44,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-12"
   },
@@ -10,12 +10,12 @@
     "lastSeen": "2026-12-09"
   },
   "How many years of exp in fullstack ?": {
-    "count": 38,
+    "count": 39,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-12"
   },
   "How many years of experience do you have in Java/ Spring Boot?": {
-    "count": 37,
+    "count": 38,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-12"
   },
@@ -49,15 +49,15 @@
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-05"
   },
+  "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
+    "count": 20,
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-12"
+  },
   "Current Location": {
     "count": 19,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-06"
-  },
-  "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
-    "count": 19,
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-12"
   },
   "What GenAI technologies have you worked on? (LLM, OpenAI, Azure OpenAI, RAG, AI Agents, MCP, LangChain, etc.)": {
     "count": 18,
@@ -379,6 +379,11 @@
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
   },
+  "Have you used AI tools like Cursor, GitHub Copilot or Claude for development?": {
+    "count": 4,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-12"
+  },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
     "count": 3,
     "firstSeen": "2026-11-26",
@@ -424,7 +429,7 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
-  "Have you used AI tools like Cursor, GitHub Copilot or Claude for development?": {
+  "Which of these locations are you willing to relocate to? [options: Bengaluru | Chennai | Hyderabad]": {
     "count": 3,
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-12"
@@ -484,7 +489,7 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
-  "Which of these locations are you willing to relocate to? [options: Bengaluru | Chennai | Hyderabad]": {
+  "What is your experience working with Python with Fast API / Flask?": {
     "count": 2,
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-12"
@@ -564,9 +569,9 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
-  "What is your experience working with Python with Fast API / Flask?": {
+  "Do you have hands-on project experience working with Databricks, PySpark, and Delta Lake/Lakehouse architecture?": {
     "count": 1,
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-12"
   }
 }
