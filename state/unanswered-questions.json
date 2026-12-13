@@ -20,7 +20,7 @@
     "lastSeen": "2026-12-12"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 38,
+    "count": 39,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-13"
   },
@@ -40,7 +40,7 @@
     "lastSeen": "2026-12-07"
   },
   "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
-    "count": 25,
+    "count": 26,
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-13"
   },
@@ -174,6 +174,11 @@
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-12"
   },
+  "How many years of experience do you have in Laravel?": {
+    "count": 9,
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-13"
+  },
   "Are you available for F2F? 5th Dec ( Hyderabad & Bangalore)": {
     "count": 8,
     "firstSeen": "2026-11-30",
@@ -198,11 +203,6 @@
     "count": 8,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
-  },
-  "How many years of experience do you have in Laravel?": {
-    "count": 8,
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-13"
   },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
@@ -233,6 +233,11 @@
     "count": 7,
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-12"
+  },
+  "Have you ever served in the military?": {
+    "count": 7,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-13"
   },
   "Preferred Location": {
     "count": 6,
@@ -359,11 +364,6 @@
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-12"
   },
-  "Have you ever served in the military?": {
-    "count": 5,
-    "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-13"
-  },
   "How many years of experience do you have in Java?": {
     "count": 4,
     "firstSeen": "2026-11-25",
@@ -449,6 +449,36 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
+  "How many years of experience do you have in Spring Boot and Microservices? If no experience mention NA.": {
+    "count": 3,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-13"
+  },
+  "Are you ready for payroll: Nasdaq CLPS Global (Singapore based org) 12months contract renewable?": {
+    "count": 3,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "How many years of experience do you have in Sprint Security / JWT?": {
+    "count": 3,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "How many years of experience do you have in .net core?": {
+    "count": 3,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "In which domain have you managed projects or programs?": {
+    "count": 3,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "How many years of experience do you have in Spring Security?": {
+    "count": 3,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
     "firstSeen": "2026-11-25",
@@ -489,40 +519,10 @@
     "firstSeen": "2026-12-03",
     "lastSeen": "2026-12-03"
   },
-  "How many years of experience do you have in Spring Boot and Microservices? If no experience mention NA.": {
-    "count": 2,
-    "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07"
-  },
   "How many years of experience do you have in C#?": {
     "count": 2,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
-  },
-  "Are you ready for payroll: Nasdaq CLPS Global (Singapore based org) 12months contract renewable?": {
-    "count": 2,
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
-  },
-  "How many years of experience do you have in Sprint Security / JWT?": {
-    "count": 2,
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
-  },
-  "How many years of experience do you have in .net core?": {
-    "count": 2,
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
-  },
-  "In which domain have you managed projects or programs?": {
-    "count": 2,
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
-  },
-  "How many years of experience do you have in Spring Security?": {
-    "count": 2,
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
   },
   "How many years of experience do you have in Aem?": {
     "count": 1,
@@ -600,6 +600,11 @@
     "lastSeen": "2026-12-09"
   },
   "Do you have hands-on experience in PHP Laravel development?": {
+    "count": 1,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-13"
+  },
+  "Frameworks/tools: Redux, Axios, REST API integration, Git.?": {
     "count": 1,
     "firstSeen": "2026-12-13",
     "lastSeen": "2026-12-13"
