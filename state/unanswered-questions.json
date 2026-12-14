@@ -25,12 +25,12 @@
     "lastSeen": "2026-12-14"
   },
   "How many years of experience do you have in .Net?": {
-    "count": 34,
+    "count": 35,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-14"
   },
   "In Node.js, how many years of overall experience do you have? [options: 0 to 5 yrs | 5.1 and above]": {
-    "count": 28,
+    "count": 29,
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-14"
   },
@@ -40,9 +40,9 @@
     "lastSeen": "2026-12-08"
   },
   "Will you attend the walk-in?": {
-    "count": 26,
+    "count": 27,
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-14"
   },
   "What is your current employment status?": {
     "count": 23,
@@ -65,9 +65,9 @@
     "lastSeen": "2026-12-05"
   },
   "Are you available to take an Interview on Saturday (Virtual Round)?": {
-    "count": 15,
+    "count": 16,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-01"
+    "lastSeen": "2026-12-14"
   },
   "How many years of experience do you have in Fullstack Development?": {
     "count": 13,
@@ -109,6 +109,11 @@
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-11"
   },
+  "Have you ever served in the military?": {
+    "count": 11,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-14"
+  },
   "How many years of experience do you have in Java 8/11/21?": {
     "count": 10,
     "firstSeen": "2026-11-26",
@@ -137,11 +142,6 @@
   "How many years of experience do you have in Laravel?": {
     "count": 10,
     "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-14"
-  },
-  "Have you ever served in the military?": {
-    "count": 10,
-    "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-14"
   },
   "Are you a full stack developer?": {
@@ -319,6 +319,11 @@
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-12"
   },
+  "How many years of experience do you have in Spring Boot and Microservices? If no experience mention NA.": {
+    "count": 6,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-14"
+  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -363,11 +368,6 @@
     "count": 5,
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-12"
-  },
-  "How many years of experience do you have in Spring Boot and Microservices? If no experience mention NA.": {
-    "count": 5,
-    "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-14"
   },
   "How many years of experience do you have in Java?": {
     "count": 4,
@@ -613,5 +613,25 @@
     "count": 1,
     "firstSeen": "2026-12-13",
     "lastSeen": "2026-12-13"
+  },
+  "How many years of experience do you have working in a software product-based environment?": {
+    "count": 1,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  "Are you available for F2F Interview?": {
+    "count": 1,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  "Do you use TypeScript in your projects?": {
+    "count": 1,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  "How Many years of experience you have in Angular/React? Please mention the number of years also?": {
+    "count": 1,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
   }
 }
