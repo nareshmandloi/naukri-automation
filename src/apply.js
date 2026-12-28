@@ -221,8 +221,11 @@ async function main() {
     console.log(`\n${found.size} unique jobs, ${candidates.length} match the resume\n`);
 
     let applied = 0;
+    // Unconfirmed attempts count against the cap too, since they may have
+    // gone through; otherwise a page change could run past the daily limit.
+    let unconfirmed = 0;
     for (const [i, { job, score }] of candidates.entries()) {
-      if (applied >= runCap) break;
+      if (applied + unconfirmed >= runCap) break;
 
       const label = String(i + 1);
       const name = showDetails ? `${job.title} @ ${job.company}` : `job ${label}`;
@@ -270,7 +273,10 @@ async function main() {
         }
       }
       if (outcome === 'needs-answers') manualJobs.push({ ...record, note: lastUnanswered ?? '' });
-      if (outcome === 'unknown') errors += 1;
+      if (outcome === 'unknown') {
+        errors += 1;
+        unconfirmed += 1;
+      }
       // Debug aid: stop at the first questionnaire so its handling can be
       // inspected without spending more applications.
       if (bool(process.env.STOP_AFTER_QUESTIONNAIRE) && /answers/.test(outcome)) {

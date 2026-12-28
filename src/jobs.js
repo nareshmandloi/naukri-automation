@@ -5,7 +5,10 @@ const ORIGIN = 'https://www.naukri.com';
 // Candidate selectors, most specific first, because Naukri A/B-tests markup.
 const SELECTORS = {
   card: ['.srp-jobtuple-wrapper', 'article.jobTuple', '.cust-job-tuple'],
-  alreadyApplied: ['#already-applied', 'button:text-is("Applied")', 'span:text-is("Applied")'],
+  // Not 'span:text-is("Applied")': the newer job page keeps a hidden "Applied"
+  // label inside every Quick apply button, so that matched unapplied jobs too.
+  // quickApplyState() reads that button instead.
+  alreadyApplied: ['#already-applied', 'button:text-is("Applied")'],
   external: ['#company-site-button', 'button:has-text("Apply on company site")'],
   apply: ['#apply-button', 'button:text-is("Apply")', 'button:text-is("I am interested")'],
   // Employer questionnaires open in a chat-style drawer. They are answered
@@ -81,26 +84,96 @@ async function scrapeCards(page) {
   }, SELECTORS.card);
 }
 
+async function waitFor(page, condition, timeout) {
+  const end = Date.now() + timeout;
+  while (Date.now() < end) {
+    if (condition()) return true;
+    await page.waitForTimeout(250);
+  }
+  return condition();
+}
+
 /** Returns the jobs posted in the last day for one keyword. */
-export async function searchJobs(page, keyword, options) {
+export async function searchJobs(page, keyword, options = {}) {
   const url = searchUrl(keyword, options);
+  const maxPages = options.maxPages ?? 5;
 
-  // The results page loads its listings from this endpoint. Reading that
-  // response is far sturdier than scraping cards, and it carries the full
-  // skill list where the cards show a truncated one.
-  const apiResponse = page
-    .waitForResponse((r) => r.url().includes('/jobapi/v3/search') && r.ok(), { timeout: 30000 })
-    .catch(() => null);
+  // The results page loads its listings from this endpoint, 20 at a time.
+  // Reading those responses is far sturdier than scraping cards, and they
+  // carry the full skill list where the cards show a truncated one.
+  const pages = [];
+  let total = null;
+  const onResponse = async (r) => {
+    if (!r.url().includes('/jobapi/v3/search') || !r.ok()) return;
+    const json = await r.json().catch(() => null);
+    if (!json) return;
+    total = json.noOfJobs ?? total;
+    pages.push(parseSearchApi(json));
+  };
+  page.on('response', onResponse);
 
-  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  try {
+    await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await waitFor(page, () => pages.length > 0, 30000);
 
-  const response = await apiResponse;
-  let jobs = response ? parseSearchApi(await response.json().catch(() => null)) : [];
+    // Later pages load as the list is scrolled; the old numbered page URLs
+    // (…-jobs-2) now just return page 1 again.
+    while (pages.length && pages.length < maxPages) {
+      if (total != null && pages.flat().length >= total) break;
+      const before = pages.length;
+      await page.mouse.wheel(0, 5000);
+      if (!(await waitFor(page, () => pages.length > before, 5000))) break;
+    }
+  } finally {
+    page.off('response', onResponse);
+  }
 
+  let jobs = [...new Map(pages.flat().map((j) => [j.id, j])).values()];
   if (!jobs.length && (await firstMatch(page, SELECTORS.card, { timeout: 15000 }))) {
     jobs = await scrapeCards(page);
   }
   return jobs;
+}
+
+/**
+ * Naukri's newer job page has a single "Quick apply" button holding two
+ * stacked labels, "Quick apply" and "Applied". The one that applies is slid
+ * into the button and the other sits clipped outside it, so both count as
+ * visible to Playwright and text selectors cannot tell the states apart.
+ * Returns 'apply' (and tags the button), 'applied', 'changing' mid-animation,
+ * or null when the page has no such button.
+ */
+async function quickApplyState(page) {
+  return page
+    .evaluate(() => {
+      const ownText = (el) =>
+        [...el.childNodes]
+          .filter((n) => n.nodeType === 3)
+          .map((n) => n.textContent)
+          .join('')
+          .trim()
+          .toLowerCase();
+      for (const button of document.querySelectorAll('button')) {
+        const box = button.getBoundingClientRect();
+        if (!box.width || !box.height) continue;
+        const spans = [...button.querySelectorAll('span')];
+        const quick = spans.find((s) => ownText(s) === 'quick apply');
+        const applied = spans.find((s) => ownText(s) === 'applied');
+        if (!quick || !applied) continue;
+        const inButton = (s) => {
+          const r = s.getBoundingClientRect();
+          return r.height > 0 && r.top >= box.top - 2 && r.bottom <= box.bottom + 2;
+        };
+        if (inButton(applied) && !inButton(quick)) return 'applied';
+        if (inButton(quick) && !inButton(applied) && !button.disabled) {
+          button.setAttribute('data-naukri-bot', 'quick-apply');
+          return 'apply';
+        }
+        return 'changing';
+      }
+      return null;
+    })
+    .catch(() => null);
 }
 
 async function visible(page, candidates) {
@@ -129,6 +202,12 @@ export async function applyToJob(page, job, { dryRun, artifactDir, label, answer
   while (Date.now() < deadline) {
     if (await visible(page, SELECTORS.alreadyApplied)) return 'already-applied';
     if (await visible(page, SELECTORS.external)) return 'external';
+    const quick = await quickApplyState(page);
+    if (quick === 'applied') return 'already-applied';
+    if (quick === 'apply') {
+      applyButton = page.locator('button[data-naukri-bot="quick-apply"]').first();
+      break;
+    }
     applyButton = await visible(page, SELECTORS.apply);
     if (applyButton) break;
     await page.waitForTimeout(500);
@@ -140,6 +219,7 @@ export async function applyToJob(page, job, { dryRun, artifactDir, label, answer
 
   if (dryRun) return 'dry-run';
 
+  const jobPath = new URL(page.url()).pathname;
   await applyButton.click();
 
   let outcomeDeadline = Date.now() + 25000;
@@ -148,7 +228,10 @@ export async function applyToJob(page, job, { dryRun, artifactDir, label, answer
     if (/saveapply|apply-confirmation|myapply/i.test(page.url())) {
       return answeredQuestions ? 'applied+answers' : 'applied';
     }
-    if (await visible(page, SELECTORS.alreadyApplied)) {
+    if (
+      (await visible(page, SELECTORS.alreadyApplied)) ||
+      (await quickApplyState(page)) === 'applied'
+    ) {
       return answeredQuestions ? 'applied+answers' : 'applied';
     }
     if (await visible(page, SELECTORS.questionnaire)) {
@@ -169,9 +252,30 @@ export async function applyToJob(page, job, { dryRun, artifactDir, label, answer
       return answeredQuestions ? 'applied+answers' : 'applied';
     }
     if (text.includes('daily quota') || text.includes('reached the maximum')) return 'quota';
+    // Newer pages move on to a "Similar opportunities" list once a
+    // questionnaire is submitted, with no confirmation message to read.
+    if (new URL(page.url()).pathname !== jobPath) break;
     await page.waitForTimeout(500);
   }
 
+  // No confirmation seen: reopen the job, whose button reads "Applied" once
+  // Naukri has the application.
+  if (await appliedOnJobPage(page, job.url)) {
+    return answeredQuestions ? 'applied+answers' : 'applied';
+  }
   await capture(page, `job-${label}-unconfirmed`, artifactDir);
   return 'unknown';
+}
+
+async function appliedOnJobPage(page, url) {
+  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => null);
+  const deadline = Date.now() + 15000;
+  while (Date.now() < deadline) {
+    if (await visible(page, SELECTORS.alreadyApplied)) return true;
+    const quick = await quickApplyState(page);
+    if (quick === 'applied') return true;
+    if (quick === 'apply' || (await visible(page, SELECTORS.apply))) return false;
+    await page.waitForTimeout(500);
+  }
+  return false;
 }
