@@ -1,8 +1,8 @@
 {
   "How many years of experience do you have in Flask?": {
-    "count": 50,
+    "count": 51,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
   },
   "How many years of exp in fullstack ?": {
     "count": 42,
@@ -144,6 +144,11 @@
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-14"
   },
+  "Please select the city you are currently residing or willing to relocate to [options: Ahmedabad | Gandhinagar, Gujarat]": {
+    "count": 10,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-29"
+  },
   "Are you a full stack developer?": {
     "count": 9,
     "firstSeen": "2026-11-26",
@@ -209,11 +214,6 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
   },
-  "Please select the city you are currently residing or willing to relocate to [options: Ahmedabad | Gandhinagar, Gujarat]": {
-    "count": 8,
-    "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-28"
-  },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
     "firstSeen": "2026-11-27",
@@ -253,6 +253,11 @@
     "count": 7,
     "firstSeen": "2026-11-29",
     "lastSeen": "2026-12-15"
+  },
+  "How many years of experience do you have in Full Stack?": {
+    "count": 7,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-29"
   },
   "Preferred Location": {
     "count": 6,
@@ -338,11 +343,6 @@
     "count": 6,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-15"
-  },
-  "How many years of experience do you have in Full Stack?": {
-    "count": 6,
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-28"
   },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
@@ -469,6 +469,31 @@
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-15"
   },
+  "Do you have experience with design patterns and data structures? If yes which are those?": {
+    "count": 4,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "Are you a fullstack developer?": {
+    "count": 4,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "Do you have exp in saas Product?": {
+    "count": 4,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "How many years of experience do you have in Automation Testing?": {
+    "count": 4,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "How many years of experience do you have in Groovy Scripting?": {
+    "count": 4,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
     "count": 3,
     "firstSeen": "2026-11-26",
@@ -513,31 +538,6 @@
     "count": 3,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
-  },
-  "Do you have experience with design patterns and data structures? If yes which are those?": {
-    "count": 3,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
-  },
-  "Are you a fullstack developer?": {
-    "count": 3,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
-  },
-  "Do you have exp in saas Product?": {
-    "count": 3,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
-  },
-  "How many years of experience do you have in Automation Testing?": {
-    "count": 3,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
-  },
-  "How many years of experience do you have in Groovy Scripting?": {
-    "count": 3,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
   },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
