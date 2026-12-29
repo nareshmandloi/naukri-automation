@@ -1,6 +1,6 @@
 {
   "How many years of experience do you have in Flask?": {
-    "count": 52,
+    "count": 53,
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-29"
   },
@@ -25,7 +25,7 @@
     "lastSeen": "2026-12-14"
   },
   "How many years of experience do you have in .Net?": {
-    "count": 36,
+    "count": 37,
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-29"
   },
@@ -69,6 +69,11 @@
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-15"
   },
+  "Please select the city you are currently residing or willing to relocate to [options: Ahmedabad | Gandhinagar, Gujarat]": {
+    "count": 14,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-29"
+  },
   "How many years of experience do you have in Fullstack Development?": {
     "count": 13,
     "firstSeen": "2026-11-26",
@@ -78,11 +83,6 @@
     "count": 12,
     "firstSeen": "2026-12-05",
     "lastSeen": "2026-12-07"
-  },
-  "Please select the city you are currently residing or willing to relocate to [options: Ahmedabad | Gandhinagar, Gujarat]": {
-    "count": 12,
-    "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-29"
   },
   "How many years of experience do you have in Web Developer Lead?": {
     "count": 11,
@@ -189,6 +189,11 @@
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-12"
   },
+  "How many years of experience do you have in Full Stack?": {
+    "count": 9,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-29"
+  },
   "Are you available for F2F? 5th Dec ( Hyderabad & Bangalore)": {
     "count": 8,
     "firstSeen": "2026-11-30",
@@ -213,11 +218,6 @@
     "count": 8,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
-  },
-  "How many years of experience do you have in Full Stack?": {
-    "count": 8,
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-29"
   },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
@@ -344,6 +344,31 @@
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-15"
   },
+  "Do you have experience with design patterns and data structures? If yes which are those?": {
+    "count": 6,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "Are you a fullstack developer?": {
+    "count": 6,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "Do you have exp in saas Product?": {
+    "count": 6,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "How many years of experience do you have in Automation Testing?": {
+    "count": 6,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
+  "How many years of experience do you have in Groovy Scripting?": {
+    "count": 6,
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-29"
+  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -398,31 +423,6 @@
     "count": 5,
     "firstSeen": "2026-12-28",
     "lastSeen": "2026-12-28"
-  },
-  "Do you have experience with design patterns and data structures? If yes which are those?": {
-    "count": 5,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-29"
-  },
-  "Are you a fullstack developer?": {
-    "count": 5,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-29"
-  },
-  "Do you have exp in saas Product?": {
-    "count": 5,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-29"
-  },
-  "How many years of experience do you have in Automation Testing?": {
-    "count": 5,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-29"
-  },
-  "How many years of experience do you have in Groovy Scripting?": {
-    "count": 5,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-29"
   },
   "How many years of experience do you have in Java?": {
     "count": 4,
@@ -683,5 +683,10 @@
     "count": 1,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-14"
+  },
+  "5.Which location are you comfortable attending for the in-person (F2F Walk-in) Phygital Recruitment Drive on 8th or 9th January 2027?": {
+    "count": 1,
+    "firstSeen": "2026-12-29",
+    "lastSeen": "2026-12-29"
   }
 }
