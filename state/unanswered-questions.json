@@ -5,7 +5,7 @@
     "lastSeen": "2026-12-29"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 45,
+    "count": 46,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-31"
   },
@@ -154,6 +154,11 @@
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-29"
   },
+  "How many years of experience do you have in Agentic Ai?": {
+    "count": 10,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-31"
+  },
   "Are you a full stack developer?": {
     "count": 9,
     "firstSeen": "2026-11-26",
@@ -193,11 +198,6 @@
     "count": 9,
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-12"
-  },
-  "How many years of experience do you have in Agentic Ai?": {
-    "count": 9,
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-31"
   },
   "Are you available for F2F? 5th Dec ( Hyderabad & Bangalore)": {
     "count": 8,
@@ -379,6 +379,16 @@
     "firstSeen": "2026-12-29",
     "lastSeen": "2026-12-31"
   },
+  "How many years of experience do you have in AI?": {
+    "count": 6,
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-31"
+  },
+  "Are you available for F2F Interview in Bangalore?": {
+    "count": 6,
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-31"
+  },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
     "count": 5,
     "firstSeen": "2026-11-27",
@@ -433,16 +443,6 @@
     "count": 5,
     "firstSeen": "2026-12-28",
     "lastSeen": "2026-12-28"
-  },
-  "How many years of experience do you have in AI?": {
-    "count": 5,
-    "firstSeen": "2026-12-30",
-    "lastSeen": "2026-12-31"
-  },
-  "Are you available for F2F Interview in Bangalore?": {
-    "count": 5,
-    "firstSeen": "2026-12-30",
-    "lastSeen": "2026-12-31"
   },
   "How many years of experience do you have in Java?": {
     "count": 4,
@@ -703,5 +703,10 @@
     "count": 1,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-14"
+  },
+  "How many years of experience do you have in Java EE?": {
+    "count": 1,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
   }
 }
