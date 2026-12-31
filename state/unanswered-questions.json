@@ -5,7 +5,7 @@
     "lastSeen": "2026-12-29"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 46,
+    "count": 47,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-31"
   },
@@ -289,6 +289,16 @@
     "firstSeen": "2026-12-29",
     "lastSeen": "2026-12-31"
   },
+  "How many years of experience do you have in AI?": {
+    "count": 7,
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-31"
+  },
+  "Are you available for F2F Interview in Bangalore?": {
+    "count": 7,
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-31"
+  },
   "Preferred Location": {
     "count": 6,
     "firstSeen": "2026-11-26",
@@ -377,16 +387,6 @@
   "How many years of hands-on experience do you have with Python, FastAPI/Flask, and React.js/Angular? Please specify your experience with each.": {
     "count": 6,
     "firstSeen": "2026-12-29",
-    "lastSeen": "2026-12-31"
-  },
-  "How many years of experience do you have in AI?": {
-    "count": 6,
-    "firstSeen": "2026-12-30",
-    "lastSeen": "2026-12-31"
-  },
-  "Are you available for F2F Interview in Bangalore?": {
-    "count": 6,
-    "firstSeen": "2026-12-30",
     "lastSeen": "2026-12-31"
   },
   "How many years of experience do you have in node js? [options: Skip this question | Skip this question]": {
@@ -619,6 +619,11 @@
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15"
   },
+  "How many years of experience do you have in Java EE?": {
+    "count": 2,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
+  },
   "How many years of experience do you have in Aem?": {
     "count": 1,
     "firstSeen": "2026-11-26",
@@ -703,10 +708,5 @@
     "count": 1,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-14"
-  },
-  "How many years of experience do you have in Java EE?": {
-    "count": 1,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2026-12-31"
   }
 }
