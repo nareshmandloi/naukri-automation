@@ -5,7 +5,7 @@
     "lastSeen": "2026-12-29"
   },
   "How many years of experience do you have in Java Fullstack?": {
-    "count": 47,
+    "count": 48,
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-12-31"
   },
@@ -119,6 +119,11 @@
     "firstSeen": "2026-12-07",
     "lastSeen": "2026-12-14"
   },
+  "How many years of experience do you have in Agentic Ai?": {
+    "count": 11,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-31"
+  },
   "How many years of experience do you have in Java 8/11/21?": {
     "count": 10,
     "firstSeen": "2026-11-26",
@@ -153,11 +158,6 @@
     "count": 10,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-29"
-  },
-  "How many years of experience do you have in Agentic Ai?": {
-    "count": 10,
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-31"
   },
   "Are you a full stack developer?": {
     "count": 9,
@@ -224,6 +224,16 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
   },
+  "How many years of experience do you have in AI?": {
+    "count": 8,
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-31"
+  },
+  "Are you available for F2F Interview in Bangalore?": {
+    "count": 8,
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-31"
+  },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
     "firstSeen": "2026-11-27",
@@ -287,16 +297,6 @@
   "5.Which location are you comfortable attending for the in-person (F2F Walk-in) Phygital Recruitment Drive on 8th or 9th January 2027?": {
     "count": 7,
     "firstSeen": "2026-12-29",
-    "lastSeen": "2026-12-31"
-  },
-  "How many years of experience do you have in AI?": {
-    "count": 7,
-    "firstSeen": "2026-12-30",
-    "lastSeen": "2026-12-31"
-  },
-  "Are you available for F2F Interview in Bangalore?": {
-    "count": 7,
-    "firstSeen": "2026-12-30",
     "lastSeen": "2026-12-31"
   },
   "Preferred Location": {
@@ -559,6 +559,11 @@
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
   },
+  "How many years of experience do you have in Java EE?": {
+    "count": 3,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
+  },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
     "firstSeen": "2026-11-25",
@@ -618,11 +623,6 @@
     "count": 2,
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15"
-  },
-  "How many years of experience do you have in Java EE?": {
-    "count": 2,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2026-12-31"
   },
   "How many years of experience do you have in Aem?": {
     "count": 1,
@@ -708,5 +708,15 @@
     "count": 1,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-14"
+  },
+  "How many years of hands on experience do you have with Automation testing?": {
+    "count": 1,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
+  },
+  "What is your experience with Angular, JavaScript, TypeScript, and RxJS?": {
+    "count": 1,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
   }
 }
