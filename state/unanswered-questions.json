@@ -159,6 +159,11 @@
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-29"
   },
+  "How many years of experience do you have in Java EE?": {
+    "count": 10,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2027-01-02"
+  },
   "Are you a full stack developer?": {
     "count": 9,
     "firstSeen": "2026-11-26",
@@ -209,11 +214,6 @@
     "firstSeen": "2026-12-30",
     "lastSeen": "2027-01-01"
   },
-  "How many years of experience do you have in Java EE?": {
-    "count": 9,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2027-01-01"
-  },
   "Are you available for F2F? 5th Dec ( Hyderabad & Bangalore)": {
     "count": 8,
     "firstSeen": "2026-11-30",
@@ -238,6 +238,11 @@
     "count": 8,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-10"
+  },
+  "What is your experience with Angular, JavaScript, TypeScript, and RxJS?": {
+    "count": 8,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2027-01-02"
   },
   "How many years of experience in LLM/AI [options: yes | no]": {
     "count": 7,
@@ -303,11 +308,6 @@
     "count": 7,
     "firstSeen": "2026-12-29",
     "lastSeen": "2026-12-31"
-  },
-  "What is your experience with Angular, JavaScript, TypeScript, and RxJS?": {
-    "count": 7,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2027-01-01"
   },
   "Preferred Location": {
     "count": 6,
@@ -454,6 +454,11 @@
     "firstSeen": "2026-12-28",
     "lastSeen": "2026-12-28"
   },
+  "Percentage in 10%": {
+    "count": 5,
+    "firstSeen": "2027-01-01",
+    "lastSeen": "2027-01-02"
+  },
   "How many years of experience do you have in Java?": {
     "count": 4,
     "firstSeen": "2026-11-25",
@@ -524,10 +529,10 @@
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-15"
   },
-  "Percentage in 10%": {
+  "How many years of hands on experience do you have with Automation testing?": {
     "count": 4,
-    "firstSeen": "2027-01-01",
-    "lastSeen": "2027-01-01"
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2027-01-02"
   },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
     "count": 3,
@@ -573,11 +578,6 @@
     "count": 3,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
-  },
-  "How many years of hands on experience do you have with Automation testing?": {
-    "count": 3,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2027-01-01"
   },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
