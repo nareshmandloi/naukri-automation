@@ -444,6 +444,11 @@
     "firstSeen": "2026-12-28",
     "lastSeen": "2026-12-28"
   },
+  "How many years of experience do you have in Java EE?": {
+    "count": 5,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2027-01-01"
+  },
   "How many years of experience do you have in Java?": {
     "count": 4,
     "firstSeen": "2026-11-25",
@@ -514,11 +519,6 @@
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-15"
   },
-  "How many years of experience do you have in Java EE?": {
-    "count": 4,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2027-01-01"
-  },
   "Are you available For face to Face Interview on 26th Nov at Capgemini Bangalore (EPIP) Office.": {
     "count": 3,
     "firstSeen": "2026-11-26",
@@ -563,6 +563,11 @@
     "count": 3,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09"
+  },
+  "What is your experience with Angular, JavaScript, TypeScript, and RxJS?": {
+    "count": 3,
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2027-01-01"
   },
   "Are you available for F2F at bangalore location on 28th November (Saturday)?": {
     "count": 2,
@@ -624,7 +629,7 @@
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-15"
   },
-  "What is your experience with Angular, JavaScript, TypeScript, and RxJS?": {
+  "How many years of hands on experience do you have with Automation testing?": {
     "count": 2,
     "firstSeen": "2026-12-31",
     "lastSeen": "2027-01-01"
@@ -713,10 +718,5 @@
     "count": 1,
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-14"
-  },
-  "How many years of hands on experience do you have with Automation testing?": {
-    "count": 1,
-    "firstSeen": "2026-12-31",
-    "lastSeen": "2026-12-31"
   }
 }
