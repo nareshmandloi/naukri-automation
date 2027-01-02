@@ -214,6 +214,11 @@
     "firstSeen": "2026-12-30",
     "lastSeen": "2027-01-01"
   },
+  "Percentage in 10%": {
+    "count": 9,
+    "firstSeen": "2027-01-01",
+    "lastSeen": "2027-01-02"
+  },
   "Are you available for F2F? 5th Dec ( Hyderabad & Bangalore)": {
     "count": 8,
     "firstSeen": "2026-11-30",
@@ -242,11 +247,6 @@
   "What is your experience with Angular, JavaScript, TypeScript, and RxJS?": {
     "count": 8,
     "firstSeen": "2026-12-31",
-    "lastSeen": "2027-01-02"
-  },
-  "Percentage in 10%": {
-    "count": 8,
-    "firstSeen": "2027-01-01",
     "lastSeen": "2027-01-02"
   },
   "How many years of experience in LLM/AI [options: yes | no]": {
